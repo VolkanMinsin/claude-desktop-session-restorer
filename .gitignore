@@ -1,0 +1,18 @@
+# Never commit Claude user data
+.claude/
+**/.claude/
+*.jsonl
+local_*.json
+.credentials.json
+
+# Generated backups and logs
+session-restorer-backups/
+claude-code-sessions-backup/
+*.log
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
